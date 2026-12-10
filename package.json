@@ -1,0 +1,22 @@
+{
+  "name": "discord-amida-bot",
+  "version": "1.0.0",
+  "description": "Discord専用プレゼント交換あみだくじBot（1つの循環輪保証・高解像度PNG/アニメーションGIF生成対応）",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node --no-warnings=ExperimentalWarning src/index.js",
+    "register": "node --no-warnings=ExperimentalWarning src/commands/register.js",
+    "test": "node --no-warnings=ExperimentalWarning --test tests/*.test.js",
+    "preview:image": "node --no-warnings=ExperimentalWarning scripts/generate-preview.js"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "^0.1.73",
+    "discord.js": "^14.19.3",
+    "dotenv": "^16.5.0",
+    "gifenc": "^1.0.3"
+  }
+}

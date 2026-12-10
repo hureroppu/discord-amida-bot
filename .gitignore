@@ -1,0 +1,20 @@
+# Environment variables (NEVER commit tokens)
+.env
+
+# Dependencies
+node_modules/
+
+# SQLite database files
+data/
+*.db
+*.db-shm
+*.db-wal
+
+# Temporary / preview outputs
+preview/
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
